@@ -93,7 +93,7 @@
 			&none   &kp KP_ASTERISK    &kp N7         &kp N8         &kp N9                &kp PLUS                                                &kp PLUS   &kp N7                &kp N8         &kp N9         &kp KP_ASTERISK    &none
 			&none   &hm_l LCTRL SLASH  &hm_l LALT N4  &hm_l LGUI N5  &hm_shift_l LSHFT N6  &kp MINUS                                               &kp MINUS  &hm_shift_r RSHFT N4  &hm_r RGUI N5  &hm_r RALT N6  &hm_r RCTRL SLASH  &none
 			&none   &kp N0             &kp N1         &kp N2         &kp NUMBER_3          &kp DOT    &none                                &trans  &kp DOT    &kp N1                &kp N2         &kp N3         &kp N0             &none
-			                           &none          &none          &trans                &trans     &trans                               &trans  &lt NUM BSPC  &trans             &none          &none
+			                           &none          &none          &trans                &trans     &kp N0                               &trans  &lt NUM BSPC  &trans             &none          &none
 			>;
 			
 			sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN  &inc_dec_kp C_BRI_INC C_BRI_DEC>;
@@ -106,7 +106,7 @@
 			&none   &kp KP_ASTERISK    &kp N7         &kp N8         &kp N9                &kp PLUS                                                &kp HOME  &kp PG_DN               &kp PG_UP      &kp END          &kp INSERT               &none
 			&none   &hm_l LCTRL SLASH  &hm_l LALT N4  &hm_l LGUI N5  &hm_shift_l LSHFT N6  &kp MINUS                                               &kp LEFT  &hm_shift_r RSHFT DOWN  &hm_r RGUI UP  &hm_r RALT RIGHT &hm_r RCTRL PAUSE_BREAK  &none
 			&none   &kp N0             &kp N1         &kp N2         &kp NUMBER_3          &kp DOT    &none                                &trans  &trans    &none                   &none          &none            &sk MY_HYPER             &none
-			                           &none          &none          &caps_word            &caps_lock &trans                               &trans  &trans    &trans                  &none          &none
+			                           &none          &none          &caps_word            &caps_lock &kp N0                               &trans  &trans    &trans                  &none          &none
 			>;
 			
 			sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN  &inc_dec_kp C_BRI_INC C_BRI_DEC>;
