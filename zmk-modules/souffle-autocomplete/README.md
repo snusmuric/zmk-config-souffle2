@@ -8,8 +8,10 @@ This in-repository ZMK module provides a standalone, zero-parameter behavior:
 
 Bind it to any key in the keymap. It does not replace, intercept, or send Tab.
 When pressed, it predicts and types the rest of the current word; if there is
-no completion, it does nothing. The keymap includes the behavior declaration
-but does not assign it to a key by default.
+no completion, it does nothing. Repeating the same trigger cycles through
+alternative completions by deleting the suffix it just inserted and typing the
+next candidate. Any other physical key press cancels cycling. The keymap
+includes the behavior declaration but does not assign it to a key by default.
 
 The central half tracks plain A–Z letters, spaces, and Backspace. Other keys or
 modified typing clear the context. Inference runs locally on a low-priority
