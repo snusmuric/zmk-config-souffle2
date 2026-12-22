@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: MIT
 
 zephyr_library()
+zephyr_library_include_directories(${CMAKE_SOURCE_DIR}/include)
 
 if ((NOT CONFIG_ZMK_SPLIT) OR CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
   if(CONFIG_SOUFFLE_BEHAVIOR_AUTOCOMPLETE)

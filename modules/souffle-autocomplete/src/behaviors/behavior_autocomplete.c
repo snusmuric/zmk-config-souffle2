@@ -31,8 +31,8 @@ enum {
     AUTOCOMPLETE_TAP_MS = 20,
 };
 
-_Static_assert(AUTOCOMPLETE_CONTEXT + AUTOCOMPLETE_SUFFIX + 1 <= MS_CONTEXT,
-               "Autocomplete context and suffix must fit the model");
+BUILD_ASSERT(AUTOCOMPLETE_CONTEXT + AUTOCOMPLETE_SUFFIX + 1 <= MS_CONTEXT,
+             "Autocomplete context and suffix must fit the model");
 
 extern const uint8_t souffle_autocomplete_model[];
 
@@ -102,8 +102,8 @@ static int keycode_state_changed_cb(const zmk_event_t *eh) {
     return ZMK_EV_EVENT_BUBBLE;
 }
 
-ZMK_LISTENER(autocomplete, keycode_state_changed_cb);
-ZMK_SUBSCRIPTION(autocomplete, zmk_keycode_state_changed);
+ZMK_LISTENER(souffle_autocomplete, keycode_state_changed_cb);
+ZMK_SUBSCRIPTION(souffle_autocomplete, zmk_keycode_state_changed);
 
 static bool request_is_current(uint32_t id, uint32_t revision) {
     k_spinlock_key_t key = k_spin_lock(&state_lock);
