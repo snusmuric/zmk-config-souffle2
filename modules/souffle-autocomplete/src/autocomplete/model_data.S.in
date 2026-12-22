@@ -1,0 +1,7 @@
+.section .rodata.souffle_autocomplete_model,"a",%progbits
+.balign 4
+.global souffle_autocomplete_model
+.type souffle_autocomplete_model,%object
+souffle_autocomplete_model:
+.incbin "@SOUFFLE_AUTOCOMPLETE_MODEL@"
+.size souffle_autocomplete_model, . - souffle_autocomplete_model

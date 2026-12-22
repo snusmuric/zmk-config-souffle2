@@ -1,0 +1,8 @@
+# Copyright (c) 2026 The ZMK Contributors
+# SPDX-License-Identifier: MIT
+
+description: Complete the current word using the bundled local language model
+
+compatible: "souffle,behavior-autocomplete"
+
+include: zero_param.yaml

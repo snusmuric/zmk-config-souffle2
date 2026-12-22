@@ -33,6 +33,7 @@
 
 // Personal includes
 #include "includes/custom_keycodes.dtsi"
+#include "includes/autocomplete.dtsi"
 #include "includes/settings.dtsi"
 #include "includes/conditional_layers.dtsi"
 #include "includes/macros.dtsi"

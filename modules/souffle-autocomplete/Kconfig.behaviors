@@ -1,0 +1,4 @@
+config SOUFFLE_BEHAVIOR_AUTOCOMPLETE
+    bool
+    default y
+    depends on DT_HAS_SOUFFLE_BEHAVIOR_AUTOCOMPLETE_ENABLED

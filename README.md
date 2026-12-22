@@ -15,6 +15,14 @@ The Souffle configuration uses:
 - Multiple layers for symbols, numbers, navigation, and function keys
 - Custom macros for improved productivity
 - Combos for frequently used keys and shortcuts
+- Optional on-demand autocomplete, available as `&autocomplete`
+
+## Autocomplete
+
+The `&autocomplete` behavior is available to bind to any key; no key is
+assigned by default. It types a predicted word suffix when triggered and
+doesn't use Tab. See [`modules/souffle-autocomplete/README.md`](modules/souffle-autocomplete/README.md)
+for details.
 
 ## Tools
 
