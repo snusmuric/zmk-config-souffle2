@@ -21,7 +21,7 @@ The Souffle configuration uses:
 
 The `&autocomplete` behavior is available to bind to any key; no key is
 assigned by default. It types a predicted word suffix when triggered and
-doesn't use Tab. See [`modules/souffle-autocomplete/README.md`](modules/souffle-autocomplete/README.md)
+doesn't use Tab. See [`zmk-modules/souffle-autocomplete/README.md`](zmk-modules/souffle-autocomplete/README.md)
 for details.
 
 ## Tools
